@@ -1,0 +1,8 @@
+{
+ "mode": "strict",
+ "n": 640,
+ "steps": 3300,
+ "style": "full",
+ "seed": 6924,
+ "dataset": "fixed"
+}

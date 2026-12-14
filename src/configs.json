@@ -1,0 +1,23 @@
+{
+  "multiB": {
+    "mode": "bands",
+    "n": 640,
+    "steps": 2100,
+    "style": "full",
+    "seed": 6924
+  },
+  "strict": {
+    "mode": "strict",
+    "n": 640,
+    "steps": 3300,
+    "style": "full",
+    "seed": 6924
+  },
+  "wave": {
+    "mode": "bands",
+    "n": 640,
+    "steps": 2100,
+    "style": "wave",
+    "seed": 6924
+  }
+}

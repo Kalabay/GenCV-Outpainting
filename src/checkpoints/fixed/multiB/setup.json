@@ -1,0 +1,8 @@
+{
+ "mode": "bands",
+ "n": 640,
+ "steps": 2100,
+ "style": "full",
+ "seed": 6924,
+ "dataset": "fixed"
+}
