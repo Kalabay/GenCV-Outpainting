@@ -139,7 +139,7 @@ def main():
             subprocess.run(
                 ["tectonic", "--outdir", work, "main.tex"], cwd=root / "paper", check=True
             )
-            shutil.copyfile(Path(work) / "main.pdf", root / "report.pdf")
+            shutil.copyfile(Path(work) / "main.pdf", root / "README.pdf")
     elif action == "demo":
         if len(args.files) != 1:
             parser.error("demo photo.jpg --ratio 16:9")
